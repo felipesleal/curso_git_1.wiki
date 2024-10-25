@@ -1,4 +1,0 @@
-# Menu
-
-## Buugs
-## FAQ
